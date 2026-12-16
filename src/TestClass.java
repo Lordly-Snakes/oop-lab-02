@@ -27,6 +27,9 @@ public class TestClass {
 
     }
 
+    @NumAnnotation(countRepeat = 1)
+    private void TestMethod6(int a,ConstructorClass b){
 
+    }
 
 }
